@@ -1,0 +1,56 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.0/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+acknowledgement: Blue Brain Project & Laboratory of Neural Microcircuitry, EPFL
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Soltuzu, Liviu (2026) Example intracellular ephys data from LNMC & BBP (Version
+  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000025/draft
+contributor:
+- contactPoint:
+  - email: ' bbp.channelpedia@epfl.ch'
+    schemaKey: ContactPoint
+  includeInCitation: false
+  name: Blue Brain Project, EPFL
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Organization
+- contactPoint:
+  - email: liviusoltuzu@yahoo.com
+    schemaKey: ContactPoint
+  email: liviusoltuzu@yahoo.com
+  includeInCitation: true
+  name: Soltuzu, Liviu
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2020-06-18T13:11:33.895000+00:00'
+description: "This is a single session showing example intracellular electrophysiology
+  data collected at the Laboratory of Neural Microcircuitry, EPFL. This session holds
+  a variety of different stimulation patterns. \n\nIt also serves as an example of
+  the hierarchy of metadata tables (/general/intracellular_ephys/) and groups (/data_organization)
+  storing sweeps of a complex experimental protocol.\n\nLoad this file in pynwb with
+  load_namespaces = True.\n"
+ethicsApproval: []
+id: DANDI:000025/draft
+identifier: DANDI:000025
+keywords: []
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000025/versions/draft/assets/
+name: Example intracellular ephys data from LNMC & BBP
+protocol: []
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.0
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000025/draft
+version: draft
+wasGeneratedBy: []
